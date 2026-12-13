@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Nderon 👋
+Computer Science graduate (BSc Hons, 2:1) from the University of Nottingham, based in London. I build full-stack apps people actually use, and I'm open to graduate software roles.
 
-<!--
-**Nderon03/Nderon03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Portfolio: nderon-beqiri-portfolio.netlify.app 💼 LinkedIn: nderon-beqiri
 
-Here are some ideas to get you started:
+What I'm building
+Matchday is a football app for organising weekly games, on iOS, Android and the web. It handles fair team balancing, player ratings and awards, and payments through Stripe. Built with Expo (React Native), TypeScript, Supabase (Postgres) and Stripe. It has over 440 automated tests that run on every change in GitHub Actions. (The code is private; there's a demo video on my portfolio.)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Selected projects
+Project	What it is	Stack
+Connect4	Minimax AI with alpha-beta pruning. It won 34/40 games against human players at depth 5	Python, Tkinter
+MIN-SET-COVER Hyper-Heuristic	Selection hyper-heuristic for the minimum set cover problem	Python
+SQL Movies Database	Web app to search, add and delete movies and actors, with foreign keys keeping the data consistent	PHP, MySQL
+OpenGL Scene	3D scene with textured models, lighting and shadows, and a free-fly camera	C++, OpenGL
+Snake	Snake with levels, custom skins and a saved high-score table	Java, JavaFX, JUnit
+Tools I use
+Python · Java · TypeScript · SQL · React Native / Expo · Supabase / Postgres · Git & GitHub Actions
+
