@@ -12,7 +12,7 @@ I build full-stack apps people actually use, and I'm open to graduate software r
 It handles fair team balancing, player ratings and awards, and payments through Stripe.
 Built with Expo (React Native), TypeScript, Supabase (Postgres) and Stripe.
 It has over 440 automated tests that run on every change in GitHub Actions.
-*(The code is private; there's a demo video on my portfolio.)*
+*(The code is private. Read the [case study](https://nderon-beqiri-portfolio.netlify.app/matchday/) for how it's built.)*
 
 ### Selected projects
 
